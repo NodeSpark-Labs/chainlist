@@ -4,6 +4,7 @@
   { "name": "1inch",       "url": "https://1inch.com/swap",        "category": "DEX" },
   { "name": "Curve",       "url": "https://curve.finance",         "category": "DEX" },
   { "name": "Aerodrome",   "url": "https://aerodrome.finance",     "category": "DEX" },
+  { "name": "Bitpont",     "url": "https://www.bitpont.com/swap/ethereum/", "category": "DEX" },
   { "name": "Jumper",      "url": "https://jumper.xyz",            "category": "Bridge" },
   { "name": "Across",      "url": "https://across.to",             "category": "Bridge" },
   { "name": "Stargate",    "url": "https://stargate.finance",      "category": "Bridge" },
